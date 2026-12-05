@@ -35,6 +35,40 @@ Most of my recent work is private client systems. I'm happy to walk through a de
 
 **Resume Fix**: ATS-style résumé scoring app: upload a résumé, paste a job description, get a compatibility score and suggestions. Repo: [ai-resume-feedback](https://github.com/Haris-Kayani/ai-resume-feedback)
 
+## Certifications
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://www.educative.io/verify-certificate/EMTX395MF5">
+        <img src="assets/certificates/educative_codex.png" width="260" alt="Mastering OpenAI Codex for Agentic Coding">
+      </a>
+      <br>
+      <strong>Mastering OpenAI Codex for Agentic Coding</strong>
+      <br>
+      Educative · Sep 2026
+    </td>
+    <td align="center">
+      <a href="https://scrimba.com/fullstack-path-c0fullstack;cert2ffemzrvnBy5Bput9psBmNZGSG832QnwpJjtaYYiXExvAL">
+        <img src="assets/certificates/scrimba_fullstack.png" width="260" alt="The Full Stack Developer Path">
+      </a>
+      <br>
+      <strong>The Full Stack Developer Path</strong>
+      <br>
+      Scrimba · Jan 2026
+    </td>
+    <td align="center">
+      <a href="https://scrimba.com/frontend-path-c0j;cert2uNjfK9m1n1zhzax35WNZRyBxht4UtByN5W">
+        <img src="assets/certificates/scrimba_frontend.png" width="260" alt="The Frontend Developer Path">
+      </a>
+      <br>
+      <strong>The Frontend Developer Path</strong>
+      <br>
+      Scrimba · Nov 2025
+    </td>
+  </tr>
+</table>
+
 ## Contact
 
 - LinkedIn: [linkedin.com/in/haris-kayani-96bba2189](https://www.linkedin.com/in/haris-kayani-96bba2189/)
