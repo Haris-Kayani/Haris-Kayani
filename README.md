@@ -46,7 +46,6 @@ Most of my recent work is private client systems. I'm happy to walk through a de
       <br>
       <strong>Mastering OpenAI Codex for Agentic Coding</strong>
       <br>
-      Educative · Sep 2026
     </td>
     <td align="center">
       <a href="https://scrimba.com/fullstack-path-c0fullstack;cert2ffemzrvnBy5Bput9psBmNZGSG832QnwpJjtaYYiXExvAL">
@@ -55,7 +54,6 @@ Most of my recent work is private client systems. I'm happy to walk through a de
       <br>
       <strong>The Full Stack Developer Path</strong>
       <br>
-      Scrimba · Jan 2026
     </td>
     <td align="center">
       <a href="https://scrimba.com/frontend-path-c0j;cert2uNjfK9m1n1zhzax35WNZRyBxht4UtByN5W">
@@ -64,7 +62,6 @@ Most of my recent work is private client systems. I'm happy to walk through a de
       <br>
       <strong>The Frontend Developer Path</strong>
       <br>
-      Scrimba · Nov 2025
     </td>
   </tr>
 </table>
