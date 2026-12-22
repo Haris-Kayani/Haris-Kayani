@@ -1,6 +1,6 @@
 # Haris Kayani
 
-Software Engineer at J7 Group in Islamabad. Incoming MEng student in Software Engineering at Concordia University, Montreal (Summer 2027).
+Full-stack software engineer with 4+ years of experience building production web applications, internal operational portals, and relational database systems with JavaScript, TypeScript, React, Node.js, PostgreSQL, MongoDB, and Java. Experienced delivering systems end to end—from normalized schema design and transactional business logic to authentication, role-based access control, security hardening, and production deployment. Focused on reliable, auditable, and maintainable software built for enterprise environments.
 
 ## Tech stack
 
